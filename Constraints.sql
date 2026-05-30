@@ -15,4 +15,3 @@ INSERT INTO name VALUES(1, "Orange", 20);
 INSERT INTO name VALUES(1, "Apple", 20);
 
 SELECT * FROM name;
- 
